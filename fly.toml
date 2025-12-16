@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for eles-com-br on 2025-09-24T20:55:52-03:00
+# fly.toml app configuration file generated for eles on 2025-12-16T23:51:37Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'eles-com-br'
+app = 'eles'
 primary_region = 'gru'
 
 [build]
@@ -20,3 +20,4 @@ primary_region = 'gru'
   memory = '1gb'
   cpu_kind = 'shared'
   cpus = 1
+  memory_mb = 1024
